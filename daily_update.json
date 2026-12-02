@@ -1,35 +1,35 @@
 {
   "^DJI": {
     "name": "道瓊工業指數",
-    "price": 50935.33,
-    "change": 136.64,
-    "changePercent": 0.27,
-    "previousClose": 50798.69,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 51391.17,
+    "change": 444.2,
+    "changePercent": 0.87,
+    "previousClose": 50946.97,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "^GSPC": {
     "name": "S&P 500 指數",
-    "price": 7404.2,
-    "change": 65.85,
-    "changePercent": 0.9,
-    "previousClose": 7338.35,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 7413.87,
+    "change": 8.52,
+    "changePercent": 0.12,
+    "previousClose": 7405.35,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "^IXIC": {
     "name": "NASDAQ 指數",
-    "price": 24800.05,
-    "change": 338.28,
-    "changePercent": 1.38,
-    "previousClose": 24461.77,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 24681.64,
+    "change": -116.71,
+    "changePercent": -0.47,
+    "previousClose": 24798.35,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "^SOX": {
     "name": "費城半導體 指數",
-    "price": 9883.19,
-    "change": 449.22,
-    "changePercent": 4.76,
-    "previousClose": 9433.97,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 9682.31,
+    "change": -199.14,
+    "changePercent": -2.02,
+    "previousClose": 9881.44,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "^N225": {
     "name": "日經 225 指數",
@@ -37,7 +37,7 @@
     "change": 278.9,
     "changePercent": 0.46,
     "previousClose": 60353.83,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "^KS11": {
     "name": "韓國綜合股價指數",
@@ -45,95 +45,95 @@
     "change": 38.19,
     "changePercent": 0.72,
     "previousClose": 5310.67,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "TSM": {
     "name": "台積電 ADR",
-    "price": 378.32,
-    "change": 0.0,
-    "changePercent": 0.0,
-    "previousClose": 378.32,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 371.58,
+    "change": -2.92,
+    "changePercent": -0.78,
+    "previousClose": 374.5,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "NVDA": {
     "name": "輝達",
-    "price": 156.67,
-    "change": -0.08,
-    "changePercent": -0.05,
-    "previousClose": 156.75,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 150.58,
+    "change": -5.52,
+    "changePercent": -3.54,
+    "previousClose": 156.1,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "AAPL": {
     "name": "蘋果",
-    "price": 351.19,
-    "change": -0.42,
-    "changePercent": -0.12,
-    "previousClose": 351.61,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 351.06,
+    "change": -1.11,
+    "changePercent": -0.32,
+    "previousClose": 352.17,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "TSLA": {
     "name": "特斯拉",
-    "price": 424.46,
-    "change": 1.36,
-    "changePercent": 0.32,
-    "previousClose": 423.1,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 419.16,
+    "change": -2.79,
+    "changePercent": -0.66,
+    "previousClose": 421.95,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "SPCX": {
     "name": "太空探索",
-    "price": 137.5,
-    "change": 0.89,
-    "changePercent": 0.65,
-    "previousClose": 136.61,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 137.91,
+    "change": 1.69,
+    "changePercent": 1.24,
+    "previousClose": 136.22,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "AVGO": {
     "name": "博通",
-    "price": 341.86,
-    "change": 0.79,
-    "changePercent": 0.23,
-    "previousClose": 341.07,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 337.19,
+    "change": -1.25,
+    "changePercent": -0.37,
+    "previousClose": 338.44,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "AMD": {
     "name": "超微",
-    "price": 463.7,
-    "change": 4.14,
-    "changePercent": 0.9,
-    "previousClose": 459.56,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 464.89,
+    "change": 8.9,
+    "changePercent": 1.95,
+    "previousClose": 455.99,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "GOOGL": {
     "name": "Google",
-    "price": 299.98,
-    "change": 2.22,
-    "changePercent": 0.75,
-    "previousClose": 297.76,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 294.3,
+    "change": -2.7,
+    "changePercent": -0.91,
+    "previousClose": 297.0,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "META": {
     "name": "Meta",
-    "price": 647.97,
-    "change": 0.47,
-    "changePercent": 0.07,
-    "previousClose": 647.5,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 642.91,
+    "change": -3.42,
+    "changePercent": -0.53,
+    "previousClose": 646.33,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "AMZN": {
     "name": "亞馬遜",
-    "price": 262.48,
-    "change": -0.67,
-    "changePercent": -0.25,
-    "previousClose": 263.15,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 264.15,
+    "change": 2.27,
+    "changePercent": 0.87,
+    "previousClose": 261.88,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "BRK-B": {
     "name": "波克夏",
-    "price": 573.72,
-    "change": 6.15,
-    "changePercent": 1.08,
-    "previousClose": 567.57,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "price": 569.76,
+    "change": 1.76,
+    "changePercent": 0.31,
+    "previousClose": 568.0,
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "^TWII": {
     "name": "台股加權指數",
@@ -141,7 +141,7 @@
     "change": -357.14,
     "changePercent": -0.86,
     "previousClose": 41609.15,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "0050.TW": {
     "name": "元大台灣50",
@@ -149,7 +149,7 @@
     "change": -0.65,
     "changePercent": -0.66,
     "previousClose": 97.95,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   },
   "00631L.TW": {
     "name": "元大50正2",
@@ -157,6 +157,6 @@
     "change": -0.4,
     "changePercent": -1.41,
     "previousClose": 28.34,
-    "updatedAt": "2026-12-02 12:22:55 UTC"
+    "updatedAt": "2026-12-02 15:00:24 UTC"
   }
 }
