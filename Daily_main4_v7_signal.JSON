@@ -1,18 +1,18 @@
 {
   "strategy_name": "台指期 A++ 日線長線波段策略 V7 終極王者版 (正金字塔遞減加碼 40%->30%->20%->10% 封頂)",
   "file_name": "Daily_main4_v7_signal.JSON",
-  "generated_at": "2026-12-03 18:02:49",
+  "generated_at": "2026-12-04 18:02:40",
   "scheduled_run_time": "每日 18:00 自動更新",
   "current": {
     "card_title": "📍 最新日線行情與當前部位狀態卡 (Current)",
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "time": "13:45:00 (日盤收盤)",
-    "datetime": "2026-12-02 13:45:00",
-    "updated_at": "2026-12-03 18:02:49",
-    "open": 42200.0,
-    "high": 42541.0,
-    "low": 41004.0,
-    "close_price": 41159.0,
+    "datetime": "2026-12-04 13:45:00",
+    "updated_at": "2026-12-04 18:02:40",
+    "open": 42380.0,
+    "high": 42587.0,
+    "low": 40608.0,
+    "close_price": 40690.0,
     "wave_status": "FLAT (空手等待新波段訊號)",
     "today_signal_event": "FLAT_WAITING",
     "today_signal_description": "⚪ 空手觀望中 (今日未觸發第一筆進場條件)",
@@ -35,58 +35,58 @@
   "indicator_cards": {
     "cci_card": {
       "card_title": "📊 CCI 動量與雙週期趨勢訊號卡",
-      "date": "2026-12-02",
-      "cci14_entry_indicator": 66.04,
-      "cci14_prev_day": 57.76,
+      "date": "2026-12-04",
+      "cci14_entry_indicator": 70.25,
+      "cci14_prev_day": 90.25,
       "cci14_entry_threshold": 150.0,
       "is_cci14_above_150": false,
       "is_cci14_rebreak_150_today": false,
-      "cci12_short_exit_indicator": 100.05,
-      "cci24_mid_exit_indicator": 12.08,
+      "cci12_short_exit_indicator": 69.55,
+      "cci24_mid_exit_indicator": 15.2,
       "is_dual_cci_exit_triggered": false,
-      "status_summary": "🟢 CCI(14)=+66.0 (未達+150) | CCI(12)=+100.1, CCI(24)=+12.1 (未觸發出場)"
+      "status_summary": "🟢 CCI(14)=+70.2 (未達+150) | CCI(12)=+69.6, CCI(24)=+15.2 (未觸發出場)"
     },
     "ma_card": {
       "card_title": "📈 MA 五線均線排列與斜率角度訊號卡",
-      "date": "2026-12-02",
-      "close_price": 41159.0,
+      "date": "2026-12-04",
+      "close_price": 40690.0,
       "angle_normalization": "arctan(slope / 100) [100點/日 = 45°]",
       "ma5": {
-        "price": 40560.2,
-        "slope": 619.4,
-        "angle_deg": 80.8,
-        "raw_angle_deg": 89.9,
+        "price": 41334.4,
+        "slope": 265.4,
+        "angle_deg": 69.4,
+        "raw_angle_deg": 89.8,
         "is_rising": true
       },
       "ma10": {
-        "price": 39228.7,
-        "slope": 84.7,
-        "angle_deg": 40.3,
-        "raw_angle_deg": 89.3,
+        "price": 40045.2,
+        "slope": 481.5,
+        "angle_deg": 78.3,
+        "raw_angle_deg": 89.9,
         "is_rising": true
       },
       "ma20_monthly": {
-        "price": 40520.3,
-        "slope": -102.25,
-        "angle_deg": -45.6,
-        "raw_angle_deg": -89.4,
-        "is_rising": false,
+        "price": 40569.8,
+        "slope": 45.2,
+        "angle_deg": 24.3,
+        "raw_angle_deg": 88.7,
+        "is_rising": true,
         "is_close_above_ma20": true
       },
       "ma60_quarterly": {
-        "price": 44968.2,
-        "slope": -83.83,
-        "angle_deg": -40.0,
-        "raw_angle_deg": -89.3,
+        "price": 44804.1,
+        "slope": -100.23,
+        "angle_deg": -45.1,
+        "raw_angle_deg": -89.4,
         "is_rising": false,
-        "bias60_pct": -8.47,
+        "bias60_pct": -9.18,
         "max_bias60_limit_pct": 12.0,
         "is_overheated": false
       },
       "ma120_semiannual": {
-        "price": 45048.1,
-        "slope": -33.77,
-        "angle_deg": -18.7,
+        "price": 45006.0,
+        "slope": -33.12,
+        "angle_deg": -18.3,
         "raw_angle_deg": -88.3,
         "is_angle_above_20deg": false,
         "is_rising": false
@@ -94,28 +94,28 @@
       "is_five_ma_bull_aligned": false,
       "is_all_five_slopes_positive": false,
       "is_v4_full_resonance": false,
-      "status_summary": "MA多頭排列: 否 | 五線斜率全正: 否 | 季線乖離: -8.47%"
+      "status_summary": "MA多頭排列: 否 | 五線斜率全正: 否 | 季線乖離: -9.18%"
     },
     "macd_card": {
       "card_title": "⚡ MACD 多空動能柱狀體訊號卡",
-      "date": "2026-12-02",
-      "dif": -1213.55,
-      "macd": -1637.39,
-      "osc": 423.84,
+      "date": "2026-12-04",
+      "dif": -915.53,
+      "macd": -1390.12,
+      "osc": 474.58,
       "is_osc_positive": true,
-      "status_summary": "🟢 紅柱多方控盤 (OSC = +423.84)"
+      "status_summary": "🟢 紅柱多方控盤 (OSC = +474.58)"
     },
     "defense_card": {
       "card_title": "🛡️ V7 四重出場防線即時狀態卡",
       "line1_dual_cci_exit": {
         "rule": "CCI(12) < -100 且 CCI(24) < 0",
         "triggered": false,
-        "current_values": "CCI12=+100.1, CCI24=+12.1"
+        "current_values": "CCI12=+69.6, CCI24=+15.2"
       },
       "line2_ma20_breakdown_exit": {
         "rule": "收盤跌破 MA20 且 MA20斜率 < 0 且 OSC < 0",
         "triggered": false,
-        "current_values": "Close=41159, MA20=40520(斜率-102.2), OSC=+423.8"
+        "current_values": "Close=40690, MA20=40570(斜率+45.2), OSC=+474.6"
       },
       "line3_dynamic_breakeven": {
         "rule": "MFE>=800點守均成本+50點(且OSC<0)；MFE>=1500點守均成本+300點(且OSC<0)",
@@ -131,7 +131,7 @@
   },
   "telegram_notification": {
     "rule": "進場 (第一筆底倉)、加碼 (第1~4次加碼)、出場 (四重防線全平) 訊號觸發後連續通知 3 個交易日 (第 1/3、2/3、3/3 天)",
-    "evaluation_date": "2026-12-02",
+    "evaluation_date": "2026-12-04",
     "should_send_today": false,
     "active_alerts_count": 0,
     "active_3day_alerts": [],
