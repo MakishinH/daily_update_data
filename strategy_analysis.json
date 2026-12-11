@@ -1,7 +1,7 @@
 {
     "version": "V1",
-    "update_time": "2026-12-10 13:37:09",
-    "source_update_time": "2026-12-10 13:36:42",
+    "update_time": "2026-12-11 14:07:30",
+    "source_update_time": "2026-12-11 14:07:02",
     "summary_counts": {
         "total": 64,
         "STRONG_BUY": 25,
@@ -2755,13 +2755,13 @@
         {
             "stock_id": "6219",
             "name": "富旺",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 28.34,
-            "cumulative_yoy_percent": 36191.38,
-            "latest_month_mom_percent": 9.47,
-            "latest_month_yoy_percent": 109179.46,
-            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +36191.38%)",
+            "cumulative_revenue_billion": 29.47,
+            "cumulative_yoy_percent": 6460.42,
+            "latest_month_mom_percent": -59.75,
+            "latest_month_yoy_percent": 205.7,
+            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +6460.42%)",
             "revenue_stars": 5,
             "latest_quarter_revenue_billion": 12.77,
             "latest_quarter_revenue_qoq_percent": 914.19,
@@ -2776,25 +2776,17 @@
             "liabilities_stars": 3,
             "capital_billion": 12.5,
             "avg_operating_margin_percent": 12.0,
-            "est_cumulative_eps_op_basis": 2.72,
-            "est_cumulative_eps_after_tax": 2.12,
-            "projected_full_year_eps": 2.54,
+            "est_cumulative_eps_op_basis": 2.83,
+            "est_cumulative_eps_after_tax": 2.21,
+            "projected_full_year_eps": 2.41,
             "prev_year_2025_eps": -0.8,
             "latest_dividend": 0.5,
             "payout_ratio": 0.6,
-            "est_next_dividend": 1.52,
+            "est_next_dividend": 1.45,
             "score": 7,
             "outlook": "🔥 強烈偏多 (交屋高峰+新案擴張+獲利創高)",
             "outlook_tag": "STRONG_BUY",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 37119000,
-                    "mom_percent": 14287.21,
-                    "yoy_percent": -84.72,
-                    "cumulative_revenue": 44928000,
-                    "cumulative_growth_percent": -97.85
-                },
                 {
                     "month": "2025-12",
                     "revenue": 2724601000,
@@ -2882,6 +2874,14 @@
                     "yoy_percent": 109179.46,
                     "cumulative_revenue": 2833994000,
                     "cumulative_growth_percent": 36191.38
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 113472000,
+                    "mom_percent": -59.75,
+                    "yoy_percent": 205.7,
+                    "cumulative_revenue": 2947466000,
+                    "cumulative_growth_percent": 6460.42
                 }
             ],
             "quarterly_revenue": [
@@ -3097,13 +3097,13 @@
         {
             "stock_id": "6177",
             "name": "達麗",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 118.32,
-            "cumulative_yoy_percent": 300.24,
-            "latest_month_mom_percent": -53.9,
-            "latest_month_yoy_percent": 98.47,
-            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +300.24%)",
+            "cumulative_revenue_billion": 121.44,
+            "cumulative_yoy_percent": 264.47,
+            "latest_month_mom_percent": -24.61,
+            "latest_month_yoy_percent": -16.99,
+            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +264.47%)",
             "revenue_stars": 5,
             "latest_quarter_revenue_billion": 31.08,
             "latest_quarter_revenue_qoq_percent": -10.32,
@@ -3118,25 +3118,17 @@
             "liabilities_stars": 3,
             "capital_billion": 47.24,
             "avg_operating_margin_percent": 26.44,
-            "est_cumulative_eps_op_basis": 6.62,
-            "est_cumulative_eps_after_tax": 5.16,
-            "projected_full_year_eps": 6.19,
+            "est_cumulative_eps_op_basis": 6.8,
+            "est_cumulative_eps_after_tax": 5.3,
+            "projected_full_year_eps": 5.78,
             "prev_year_2025_eps": 3.83,
             "latest_dividend": 3.0,
             "payout_ratio": 0.78,
-            "est_next_dividend": 4.83,
+            "est_next_dividend": 4.51,
             "score": 7,
             "outlook": "🔥 強烈偏多 (交屋高峰+新案擴張+獲利創高)",
             "outlook_tag": "STRONG_BUY",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 375689000,
-                    "mom_percent": 80.24,
-                    "yoy_percent": -82.78,
-                    "cumulative_revenue": 3331934000,
-                    "cumulative_growth_percent": -72.02
-                },
                 {
                     "month": "2025-12",
                     "revenue": 6199134000,
@@ -3224,6 +3216,14 @@
                     "yoy_percent": 98.47,
                     "cumulative_revenue": 11832024000,
                     "cumulative_growth_percent": 300.24
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 311867000,
+                    "mom_percent": -24.61,
+                    "yoy_percent": -16.99,
+                    "cumulative_revenue": 12143891000,
+                    "cumulative_growth_percent": 264.47
                 }
             ],
             "quarterly_revenue": [
@@ -3610,13 +3610,13 @@
         {
             "stock_id": "1316",
             "name": "上曜",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 67.47,
-            "cumulative_yoy_percent": 107.76,
-            "latest_month_mom_percent": -11.45,
-            "latest_month_yoy_percent": 57.77,
-            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +107.76%)",
+            "cumulative_revenue_billion": 74.69,
+            "cumulative_yoy_percent": 93.85,
+            "latest_month_mom_percent": 11.01,
+            "latest_month_yoy_percent": 19.22,
+            "revenue_rating": "⭐⭐⭐⭐⭐ 強勢成長 (累計YoY +93.85%)",
             "revenue_stars": 5,
             "latest_quarter_revenue_billion": 21.47,
             "latest_quarter_revenue_qoq_percent": 2.8,
@@ -3631,8 +3631,8 @@
             "liabilities_stars": 3,
             "capital_billion": 40.16,
             "avg_operating_margin_percent": 12.5,
-            "est_cumulative_eps_op_basis": 2.1,
-            "est_cumulative_eps_after_tax": 1.64,
+            "est_cumulative_eps_op_basis": 2.32,
+            "est_cumulative_eps_after_tax": 1.81,
             "projected_full_year_eps": 1.97,
             "prev_year_2025_eps": -0.52,
             "latest_dividend": 0.0,
@@ -3642,14 +3642,6 @@
             "outlook": "🔥 強烈偏多 (交屋高峰+新案擴張+獲利創高)",
             "outlook_tag": "STRONG_BUY",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 605369000,
-                    "mom_percent": 46.91,
-                    "yoy_percent": 266.03,
-                    "cumulative_revenue": 3852714000,
-                    "cumulative_growth_percent": 197.13
-                },
                 {
                     "month": "2025-12",
                     "revenue": 630347000,
@@ -3737,6 +3729,14 @@
                     "yoy_percent": 57.77,
                     "cumulative_revenue": 6746777000,
                     "cumulative_growth_percent": 107.76
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 721733000,
+                    "mom_percent": 11.01,
+                    "yoy_percent": 19.22,
+                    "cumulative_revenue": 7468510000,
+                    "cumulative_growth_percent": 93.85
                 }
             ],
             "quarterly_revenue": [
@@ -4805,177 +4805,6 @@
             ]
         },
         {
-            "stock_id": "2412",
-            "name": "中華電",
-            "latest_month": "2026-10",
-            "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 2126.93,
-            "cumulative_yoy_percent": 11.13,
-            "latest_month_mom_percent": -2.67,
-            "latest_month_yoy_percent": 13.45,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 11.13%)",
-            "revenue_stars": 4,
-            "latest_quarter_revenue_billion": 675.93,
-            "latest_quarter_revenue_qoq_percent": 10.15,
-            "latest_inventories_billion": 184.27,
-            "inventories_qoq_percent": 4.69,
-            "inventory_replenish_billion": 684.19,
-            "inventory_rating": "⭐⭐⭐⭐⭐ 邊交屋邊擴張 (存貨逆勢 +4.69%, 回補 +684.19億)",
-            "inventory_stars": 5,
-            "latest_current_liabilities_billion": 878.45,
-            "current_liabilities_qoq_percent": -25.22,
-            "liabilities_rating": "⭐⭐⭐ 正常交屋結轉 (負債QoQ -25.22%)",
-            "liabilities_stars": 3,
-            "capital_billion": 775.74,
-            "avg_operating_margin_percent": 20.73,
-            "est_cumulative_eps_op_basis": 5.68,
-            "est_cumulative_eps_after_tax": 4.43,
-            "projected_full_year_eps": 5.32,
-            "prev_year_2025_eps": 4.99,
-            "latest_dividend": 5.2,
-            "payout_ratio": 1.0,
-            "est_next_dividend": 5.32,
-            "score": 6,
-            "outlook": "📈 偏多向上 (基本面轉強/獲利成長)",
-            "outlook_tag": "BULLISH",
-            "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 21453973000,
-                    "mom_percent": 2.49,
-                    "yoy_percent": 6.07,
-                    "cumulative_revenue": 212849854000,
-                    "cumulative_growth_percent": 3.82
-                },
-                {
-                    "month": "2025-12",
-                    "revenue": 23264555000,
-                    "mom_percent": 8.44,
-                    "yoy_percent": -6.98,
-                    "cumulative_revenue": 236114409000,
-                    "cumulative_growth_percent": 2.65
-                },
-                {
-                    "month": "2026-01",
-                    "revenue": 20413606000,
-                    "mom_percent": -12.25,
-                    "yoy_percent": 12.21,
-                    "cumulative_revenue": 20413606000,
-                    "cumulative_growth_percent": 12.21
-                },
-                {
-                    "month": "2026-02",
-                    "revenue": 18786334000,
-                    "mom_percent": -7.97,
-                    "yoy_percent": 2.73,
-                    "cumulative_revenue": 39199940000,
-                    "cumulative_growth_percent": 7.46
-                },
-                {
-                    "month": "2026-03",
-                    "revenue": 20788495000,
-                    "mom_percent": 10.66,
-                    "yoy_percent": 7.55,
-                    "cumulative_revenue": 59988435000,
-                    "cumulative_growth_percent": 7.49
-                },
-                {
-                    "month": "2026-04",
-                    "revenue": 20497863000,
-                    "mom_percent": -1.4,
-                    "yoy_percent": 7.61,
-                    "cumulative_revenue": 80486298000,
-                    "cumulative_growth_percent": 7.52
-                },
-                {
-                    "month": "2026-05",
-                    "revenue": 19523164000,
-                    "mom_percent": -4.76,
-                    "yoy_percent": 5.39,
-                    "cumulative_revenue": 100009462000,
-                    "cumulative_growth_percent": 7.1
-                },
-                {
-                    "month": "2026-06",
-                    "revenue": 21342447000,
-                    "mom_percent": 9.32,
-                    "yoy_percent": 11.4,
-                    "cumulative_revenue": 121351909000,
-                    "cumulative_growth_percent": 7.83
-                },
-                {
-                    "month": "2026-07",
-                    "revenue": 19884860000,
-                    "mom_percent": -6.83,
-                    "yoy_percent": 3.68,
-                    "cumulative_revenue": 141236769000,
-                    "cumulative_growth_percent": 7.23
-                },
-                {
-                    "month": "2026-08",
-                    "revenue": 23309496000,
-                    "mom_percent": 17.22,
-                    "yoy_percent": 25.61,
-                    "cumulative_revenue": 164546265000,
-                    "cumulative_growth_percent": 9.5
-                },
-                {
-                    "month": "2026-09",
-                    "revenue": 24398810000,
-                    "mom_percent": 4.67,
-                    "yoy_percent": 20.85,
-                    "cumulative_revenue": 188945075000,
-                    "cumulative_growth_percent": 10.84
-                },
-                {
-                    "month": "2026-10",
-                    "revenue": 23747731000,
-                    "mom_percent": -2.67,
-                    "yoy_percent": 13.45,
-                    "cumulative_revenue": 212692806000,
-                    "cumulative_growth_percent": 11.13
-                }
-            ],
-            "quarterly_revenue": [
-                {
-                    "quarter": "2025-12-31",
-                    "revenue": 65651267000,
-                    "qoq_percent": 13.34,
-                    "inventories": 13178595000,
-                    "inventories_qoq_percent": -0.23,
-                    "current_liabilities": 78942022000,
-                    "current_liabilities_qoq_percent": 18.68
-                },
-                {
-                    "quarter": "2026-03-31",
-                    "revenue": 59988435000,
-                    "qoq_percent": -8.63,
-                    "inventories": 14904433000,
-                    "inventories_qoq_percent": 13.1,
-                    "current_liabilities": 81802629000,
-                    "current_liabilities_qoq_percent": 3.62
-                },
-                {
-                    "quarter": "2026-06-30",
-                    "revenue": 61363474000,
-                    "qoq_percent": 2.29,
-                    "inventories": 17601039000,
-                    "inventories_qoq_percent": 18.09,
-                    "current_liabilities": 117472787000,
-                    "current_liabilities_qoq_percent": 43.61
-                },
-                {
-                    "quarter": "2026-09-30",
-                    "revenue": 67593166000,
-                    "qoq_percent": 10.15,
-                    "inventories": 18427228000,
-                    "inventories_qoq_percent": 4.69,
-                    "current_liabilities": 87845293000,
-                    "current_liabilities_qoq_percent": -25.22
-                }
-            ]
-        },
-        {
             "stock_id": "5533",
             "name": "皇鼎",
             "latest_month": "2026-11",
@@ -5147,15 +4976,186 @@
             ]
         },
         {
+            "stock_id": "2412",
+            "name": "中華電",
+            "latest_month": "2026-11",
+            "latest_quarter": "2026-09-30",
+            "cumulative_revenue_billion": 2360.37,
+            "cumulative_yoy_percent": 10.89,
+            "latest_month_mom_percent": -1.7,
+            "latest_month_yoy_percent": 8.81,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.89%)",
+            "revenue_stars": 4,
+            "latest_quarter_revenue_billion": 675.93,
+            "latest_quarter_revenue_qoq_percent": 10.15,
+            "latest_inventories_billion": 184.27,
+            "inventories_qoq_percent": 4.69,
+            "inventory_replenish_billion": 684.19,
+            "inventory_rating": "⭐⭐⭐⭐⭐ 邊交屋邊擴張 (存貨逆勢 +4.69%, 回補 +684.19億)",
+            "inventory_stars": 5,
+            "latest_current_liabilities_billion": 878.45,
+            "current_liabilities_qoq_percent": -25.22,
+            "liabilities_rating": "⭐⭐⭐ 正常交屋結轉 (負債QoQ -25.22%)",
+            "liabilities_stars": 3,
+            "capital_billion": 775.74,
+            "avg_operating_margin_percent": 20.73,
+            "est_cumulative_eps_op_basis": 6.31,
+            "est_cumulative_eps_after_tax": 4.92,
+            "projected_full_year_eps": 5.37,
+            "prev_year_2025_eps": 4.99,
+            "latest_dividend": 5.2,
+            "payout_ratio": 1.0,
+            "est_next_dividend": 5.37,
+            "score": 6,
+            "outlook": "📈 偏多向上 (基本面轉強/獲利成長)",
+            "outlook_tag": "BULLISH",
+            "monthly_revenue": [
+                {
+                    "month": "2025-12",
+                    "revenue": 23264555000,
+                    "mom_percent": 8.44,
+                    "yoy_percent": -6.98,
+                    "cumulative_revenue": 236114409000,
+                    "cumulative_growth_percent": 2.65
+                },
+                {
+                    "month": "2026-01",
+                    "revenue": 20413606000,
+                    "mom_percent": -12.25,
+                    "yoy_percent": 12.21,
+                    "cumulative_revenue": 20413606000,
+                    "cumulative_growth_percent": 12.21
+                },
+                {
+                    "month": "2026-02",
+                    "revenue": 18786334000,
+                    "mom_percent": -7.97,
+                    "yoy_percent": 2.73,
+                    "cumulative_revenue": 39199940000,
+                    "cumulative_growth_percent": 7.46
+                },
+                {
+                    "month": "2026-03",
+                    "revenue": 20788495000,
+                    "mom_percent": 10.66,
+                    "yoy_percent": 7.55,
+                    "cumulative_revenue": 59988435000,
+                    "cumulative_growth_percent": 7.49
+                },
+                {
+                    "month": "2026-04",
+                    "revenue": 20497863000,
+                    "mom_percent": -1.4,
+                    "yoy_percent": 7.61,
+                    "cumulative_revenue": 80486298000,
+                    "cumulative_growth_percent": 7.52
+                },
+                {
+                    "month": "2026-05",
+                    "revenue": 19523164000,
+                    "mom_percent": -4.76,
+                    "yoy_percent": 5.39,
+                    "cumulative_revenue": 100009462000,
+                    "cumulative_growth_percent": 7.1
+                },
+                {
+                    "month": "2026-06",
+                    "revenue": 21342447000,
+                    "mom_percent": 9.32,
+                    "yoy_percent": 11.4,
+                    "cumulative_revenue": 121351909000,
+                    "cumulative_growth_percent": 7.83
+                },
+                {
+                    "month": "2026-07",
+                    "revenue": 19884860000,
+                    "mom_percent": -6.83,
+                    "yoy_percent": 3.68,
+                    "cumulative_revenue": 141236769000,
+                    "cumulative_growth_percent": 7.23
+                },
+                {
+                    "month": "2026-08",
+                    "revenue": 23309496000,
+                    "mom_percent": 17.22,
+                    "yoy_percent": 25.61,
+                    "cumulative_revenue": 164546265000,
+                    "cumulative_growth_percent": 9.5
+                },
+                {
+                    "month": "2026-09",
+                    "revenue": 24398810000,
+                    "mom_percent": 4.67,
+                    "yoy_percent": 20.85,
+                    "cumulative_revenue": 188945075000,
+                    "cumulative_growth_percent": 10.84
+                },
+                {
+                    "month": "2026-10",
+                    "revenue": 23747731000,
+                    "mom_percent": -2.67,
+                    "yoy_percent": 13.45,
+                    "cumulative_revenue": 212692806000,
+                    "cumulative_growth_percent": 11.13
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 23344071000,
+                    "mom_percent": -1.7,
+                    "yoy_percent": 8.81,
+                    "cumulative_revenue": 236036877000,
+                    "cumulative_growth_percent": 10.89
+                }
+            ],
+            "quarterly_revenue": [
+                {
+                    "quarter": "2025-12-31",
+                    "revenue": 65651267000,
+                    "qoq_percent": 13.34,
+                    "inventories": 13178595000,
+                    "inventories_qoq_percent": -0.23,
+                    "current_liabilities": 78942022000,
+                    "current_liabilities_qoq_percent": 18.68
+                },
+                {
+                    "quarter": "2026-03-31",
+                    "revenue": 59988435000,
+                    "qoq_percent": -8.63,
+                    "inventories": 14904433000,
+                    "inventories_qoq_percent": 13.1,
+                    "current_liabilities": 81802629000,
+                    "current_liabilities_qoq_percent": 3.62
+                },
+                {
+                    "quarter": "2026-06-30",
+                    "revenue": 61363474000,
+                    "qoq_percent": 2.29,
+                    "inventories": 17601039000,
+                    "inventories_qoq_percent": 18.09,
+                    "current_liabilities": 117472787000,
+                    "current_liabilities_qoq_percent": 43.61
+                },
+                {
+                    "quarter": "2026-09-30",
+                    "revenue": 67593166000,
+                    "qoq_percent": 10.15,
+                    "inventories": 18427228000,
+                    "inventories_qoq_percent": 4.69,
+                    "current_liabilities": 87845293000,
+                    "current_liabilities_qoq_percent": -25.22
+                }
+            ]
+        },
+        {
             "stock_id": "4904",
             "name": "遠傳",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 978.48,
-            "cumulative_yoy_percent": 10.32,
-            "latest_month_mom_percent": 5.98,
-            "latest_month_yoy_percent": 5.32,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.32%)",
+            "cumulative_revenue_billion": 1090.59,
+            "cumulative_yoy_percent": 10.16,
+            "latest_month_mom_percent": -3.5,
+            "latest_month_yoy_percent": 8.72,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.16%)",
             "revenue_stars": 4,
             "latest_quarter_revenue_billion": 297.61,
             "latest_quarter_revenue_qoq_percent": 3.83,
@@ -5170,25 +5170,17 @@
             "liabilities_stars": 3,
             "capital_billion": 360.77,
             "avg_operating_margin_percent": 15.76,
-            "est_cumulative_eps_op_basis": 4.27,
-            "est_cumulative_eps_after_tax": 3.33,
-            "projected_full_year_eps": 4.0,
+            "est_cumulative_eps_op_basis": 4.76,
+            "est_cumulative_eps_after_tax": 3.71,
+            "projected_full_year_eps": 4.05,
             "prev_year_2025_eps": 3.82,
             "latest_dividend": 3.45,
             "payout_ratio": 0.9,
-            "est_next_dividend": 3.6,
+            "est_next_dividend": 3.65,
             "score": 6,
             "outlook": "📈 偏多向上 (基本面轉強/獲利成長)",
             "outlook_tag": "BULLISH",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 10312164000,
-                    "mom_percent": -6.52,
-                    "yoy_percent": 10.5,
-                    "cumulative_revenue": 99005425000,
-                    "cumulative_growth_percent": 4.62
-                },
                 {
                     "month": "2025-12",
                     "revenue": 11340652000,
@@ -5276,6 +5268,14 @@
                     "yoy_percent": 5.32,
                     "cumulative_revenue": 97847853000,
                     "cumulative_growth_percent": 10.32
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 11211597000,
+                    "mom_percent": -3.5,
+                    "yoy_percent": 8.72,
+                    "cumulative_revenue": 109059450000,
+                    "cumulative_growth_percent": 10.16
                 }
             ],
             "quarterly_revenue": [
@@ -7543,13 +7543,13 @@
         {
             "stock_id": "2539",
             "name": "櫻花建",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 119.7,
-            "cumulative_yoy_percent": 10.83,
-            "latest_month_mom_percent": 1314.14,
-            "latest_month_yoy_percent": 157.62,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.83%)",
+            "cumulative_revenue_billion": 129.64,
+            "cumulative_yoy_percent": 18.26,
+            "latest_month_mom_percent": -56.54,
+            "latest_month_yoy_percent": 513.31,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 18.26%)",
             "revenue_stars": 4,
             "latest_quarter_revenue_billion": 11.32,
             "latest_quarter_revenue_qoq_percent": -81.36,
@@ -7564,25 +7564,17 @@
             "liabilities_stars": 3,
             "capital_billion": 145.56,
             "avg_operating_margin_percent": 38.3,
-            "est_cumulative_eps_op_basis": 3.15,
-            "est_cumulative_eps_after_tax": 2.46,
-            "projected_full_year_eps": 2.95,
+            "est_cumulative_eps_op_basis": 3.41,
+            "est_cumulative_eps_after_tax": 2.66,
+            "projected_full_year_eps": 2.9,
             "prev_year_2025_eps": 3.78,
             "latest_dividend": 2.8,
             "payout_ratio": 0.74,
-            "est_next_dividend": 2.18,
+            "est_next_dividend": 2.15,
             "score": 4,
             "outlook": "⚖️ 中性穩健 (穩定交屋/殖利率護體)",
             "outlook_tag": "NEUTRAL",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 162105000,
-                    "mom_percent": -81.75,
-                    "yoy_percent": -58.99,
-                    "cumulative_revenue": 10962688000,
-                    "cumulative_growth_percent": 38.18
-                },
                 {
                     "month": "2025-12",
                     "revenue": 3040562000,
@@ -7670,6 +7662,14 @@
                     "yoy_percent": 157.62,
                     "cumulative_revenue": 11970034000,
                     "cumulative_growth_percent": 10.83
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 994206000,
+                    "mom_percent": -56.54,
+                    "yoy_percent": 513.31,
+                    "cumulative_revenue": 12964240000,
+                    "cumulative_growth_percent": 18.26
                 }
             ],
             "quarterly_revenue": [
@@ -7714,13 +7714,13 @@
         {
             "stock_id": "5511",
             "name": "德昌",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 93.05,
-            "cumulative_yoy_percent": 9.75,
-            "latest_month_mom_percent": -14.32,
-            "latest_month_yoy_percent": 3.53,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 9.75%)",
+            "cumulative_revenue_billion": 103.62,
+            "cumulative_yoy_percent": 10.93,
+            "latest_month_mom_percent": 19.88,
+            "latest_month_yoy_percent": 22.51,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.93%)",
             "revenue_stars": 4,
             "latest_quarter_revenue_billion": 30.76,
             "latest_quarter_revenue_qoq_percent": 4.5,
@@ -7735,25 +7735,17 @@
             "liabilities_stars": 3,
             "capital_billion": 13.6,
             "avg_operating_margin_percent": 12.43,
-            "est_cumulative_eps_op_basis": 8.5,
-            "est_cumulative_eps_after_tax": 6.63,
-            "projected_full_year_eps": 7.96,
+            "est_cumulative_eps_op_basis": 9.47,
+            "est_cumulative_eps_after_tax": 7.39,
+            "projected_full_year_eps": 8.06,
             "prev_year_2025_eps": 10.63,
             "latest_dividend": 5.59,
             "payout_ratio": 0.53,
-            "est_next_dividend": 4.22,
+            "est_next_dividend": 4.27,
             "score": 4,
             "outlook": "⚖️ 中性穩健 (穩定交屋/殖利率護體)",
             "outlook_tag": "NEUTRAL",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 862360000,
-                    "mom_percent": 1.31,
-                    "yoy_percent": 30.63,
-                    "cumulative_revenue": 9341214000,
-                    "cumulative_growth_percent": 16.09
-                },
                 {
                     "month": "2025-12",
                     "revenue": 1742497000,
@@ -7841,6 +7833,14 @@
                     "yoy_percent": 3.53,
                     "cumulative_revenue": 9305407000,
                     "cumulative_growth_percent": 9.75
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 1056487000,
+                    "mom_percent": 19.88,
+                    "yoy_percent": 22.51,
+                    "cumulative_revenue": 10361894000,
+                    "cumulative_growth_percent": 10.93
                 }
             ],
             "quarterly_revenue": [
@@ -9251,6 +9251,177 @@
             ]
         },
         {
+            "stock_id": "5209",
+            "name": "新鼎",
+            "latest_month": "2026-11",
+            "latest_quarter": "2026-09-30",
+            "cumulative_revenue_billion": 59.35,
+            "cumulative_yoy_percent": 24.5,
+            "latest_month_mom_percent": -2.35,
+            "latest_month_yoy_percent": 119.04,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 24.5%)",
+            "revenue_stars": 4,
+            "latest_quarter_revenue_billion": 20.06,
+            "latest_quarter_revenue_qoq_percent": 115.6,
+            "latest_inventories_billion": 0.0,
+            "inventories_qoq_percent": 0.0,
+            "inventory_replenish_billion": 0.0,
+            "inventory_rating": "➖ 無存貨科目 (金融/服務)",
+            "inventory_stars": 0,
+            "latest_current_liabilities_billion": 36.12,
+            "current_liabilities_qoq_percent": -1.93,
+            "liabilities_rating": "⭐⭐⭐ 正常交屋結轉 (負債QoQ -1.93%)",
+            "liabilities_stars": 3,
+            "capital_billion": 3.05,
+            "avg_operating_margin_percent": 9.3,
+            "est_cumulative_eps_op_basis": 18.1,
+            "est_cumulative_eps_after_tax": 14.12,
+            "projected_full_year_eps": 15.4,
+            "prev_year_2025_eps": 16.17,
+            "latest_dividend": 12.95,
+            "payout_ratio": 0.8,
+            "est_next_dividend": 12.32,
+            "score": 2,
+            "outlook": "⏳ 觀望等待 (交屋空窗/靜待新案入帳)",
+            "outlook_tag": "WAIT",
+            "monthly_revenue": [
+                {
+                    "month": "2025-12",
+                    "revenue": 577241000,
+                    "mom_percent": 18.65,
+                    "yoy_percent": 21.22,
+                    "cumulative_revenue": 5344422000,
+                    "cumulative_growth_percent": -16.43
+                },
+                {
+                    "month": "2026-01",
+                    "revenue": 299287000,
+                    "mom_percent": -48.15,
+                    "yoy_percent": -19.52,
+                    "cumulative_revenue": 299287000,
+                    "cumulative_growth_percent": -19.52
+                },
+                {
+                    "month": "2026-02",
+                    "revenue": 245054000,
+                    "mom_percent": -18.12,
+                    "yoy_percent": -32.27,
+                    "cumulative_revenue": 544341000,
+                    "cumulative_growth_percent": -25.81
+                },
+                {
+                    "month": "2026-03",
+                    "revenue": 296742000,
+                    "mom_percent": 21.09,
+                    "yoy_percent": -17.81,
+                    "cumulative_revenue": 841083000,
+                    "cumulative_growth_percent": -23.17
+                },
+                {
+                    "month": "2026-04",
+                    "revenue": 285106000,
+                    "mom_percent": -3.92,
+                    "yoy_percent": -27.74,
+                    "cumulative_revenue": 1126189000,
+                    "cumulative_growth_percent": -24.38
+                },
+                {
+                    "month": "2026-05",
+                    "revenue": 289500000,
+                    "mom_percent": 1.54,
+                    "yoy_percent": -32.8,
+                    "cumulative_revenue": 1415689000,
+                    "cumulative_growth_percent": -26.27
+                },
+                {
+                    "month": "2026-06",
+                    "revenue": 356053000,
+                    "mom_percent": 22.99,
+                    "yoy_percent": -28.53,
+                    "cumulative_revenue": 1771742000,
+                    "cumulative_growth_percent": -26.74
+                },
+                {
+                    "month": "2026-07",
+                    "revenue": 381127000,
+                    "mom_percent": 7.04,
+                    "yoy_percent": -25.02,
+                    "cumulative_revenue": 2152869000,
+                    "cumulative_growth_percent": -26.44
+                },
+                {
+                    "month": "2026-08",
+                    "revenue": 781310000,
+                    "mom_percent": 105.0,
+                    "yoy_percent": 92.18,
+                    "cumulative_revenue": 2934179000,
+                    "cumulative_growth_percent": -11.97
+                },
+                {
+                    "month": "2026-09",
+                    "revenue": 844050000,
+                    "mom_percent": 8.03,
+                    "yoy_percent": 84.05,
+                    "cumulative_revenue": 3778229000,
+                    "cumulative_growth_percent": -0.36
+                },
+                {
+                    "month": "2026-10",
+                    "revenue": 1091222000,
+                    "mom_percent": 29.28,
+                    "yoy_percent": 123.16,
+                    "cumulative_revenue": 4869451000,
+                    "cumulative_growth_percent": 13.75
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 1065598000,
+                    "mom_percent": -2.35,
+                    "yoy_percent": 119.04,
+                    "cumulative_revenue": 5935049000,
+                    "cumulative_growth_percent": 24.5
+                }
+            ],
+            "quarterly_revenue": [
+                {
+                    "quarter": "2025-12-31",
+                    "revenue": 1552713000,
+                    "qoq_percent": 13.05,
+                    "inventories": 0,
+                    "inventories_qoq_percent": 0.0,
+                    "current_liabilities": 3325905000,
+                    "current_liabilities_qoq_percent": 14.98
+                },
+                {
+                    "quarter": "2026-03-31",
+                    "revenue": 841083000,
+                    "qoq_percent": -45.83,
+                    "inventories": 0,
+                    "inventories_qoq_percent": 0.0,
+                    "current_liabilities": 3561067000,
+                    "current_liabilities_qoq_percent": 7.07
+                },
+                {
+                    "quarter": "2026-06-30",
+                    "revenue": 930659000,
+                    "qoq_percent": 10.65,
+                    "inventories": 0,
+                    "inventories_qoq_percent": 0.0,
+                    "current_liabilities": 3682550000,
+                    "current_liabilities_qoq_percent": 3.41
+                },
+                {
+                    "quarter": "2026-09-30",
+                    "revenue": 2006488000,
+                    "qoq_percent": 115.6,
+                    "inventories": 0,
+                    "inventories_qoq_percent": 0.0,
+                    "current_liabilities": 3612037000,
+                    "current_liabilities_qoq_percent": -1.91
+                }
+            ]
+        },
+        {
             "stock_id": "2884",
             "name": "玉山金",
             "latest_month": "2026-10",
@@ -9554,177 +9725,6 @@
                 }
             ],
             "quarterly_revenue": []
-        },
-        {
-            "stock_id": "5209",
-            "name": "新鼎",
-            "latest_month": "2026-10",
-            "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 48.69,
-            "cumulative_yoy_percent": 13.75,
-            "latest_month_mom_percent": 29.28,
-            "latest_month_yoy_percent": 123.16,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 13.75%)",
-            "revenue_stars": 4,
-            "latest_quarter_revenue_billion": 20.06,
-            "latest_quarter_revenue_qoq_percent": 115.6,
-            "latest_inventories_billion": 0.0,
-            "inventories_qoq_percent": 0.0,
-            "inventory_replenish_billion": 0.0,
-            "inventory_rating": "➖ 無存貨科目 (金融/服務)",
-            "inventory_stars": 0,
-            "latest_current_liabilities_billion": 36.12,
-            "current_liabilities_qoq_percent": -1.93,
-            "liabilities_rating": "⭐⭐⭐ 正常交屋結轉 (負債QoQ -1.93%)",
-            "liabilities_stars": 3,
-            "capital_billion": 3.05,
-            "avg_operating_margin_percent": 9.3,
-            "est_cumulative_eps_op_basis": 14.85,
-            "est_cumulative_eps_after_tax": 11.58,
-            "projected_full_year_eps": 13.9,
-            "prev_year_2025_eps": 16.17,
-            "latest_dividend": 12.95,
-            "payout_ratio": 0.8,
-            "est_next_dividend": 11.12,
-            "score": 2,
-            "outlook": "⏳ 觀望等待 (交屋空窗/靜待新案入帳)",
-            "outlook_tag": "WAIT",
-            "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 486487000,
-                    "mom_percent": -0.51,
-                    "yoy_percent": 19.71,
-                    "cumulative_revenue": 4767181000,
-                    "cumulative_growth_percent": -19.46
-                },
-                {
-                    "month": "2025-12",
-                    "revenue": 577241000,
-                    "mom_percent": 18.65,
-                    "yoy_percent": 21.22,
-                    "cumulative_revenue": 5344422000,
-                    "cumulative_growth_percent": -16.43
-                },
-                {
-                    "month": "2026-01",
-                    "revenue": 299287000,
-                    "mom_percent": -48.15,
-                    "yoy_percent": -19.52,
-                    "cumulative_revenue": 299287000,
-                    "cumulative_growth_percent": -19.52
-                },
-                {
-                    "month": "2026-02",
-                    "revenue": 245054000,
-                    "mom_percent": -18.12,
-                    "yoy_percent": -32.27,
-                    "cumulative_revenue": 544341000,
-                    "cumulative_growth_percent": -25.81
-                },
-                {
-                    "month": "2026-03",
-                    "revenue": 296742000,
-                    "mom_percent": 21.09,
-                    "yoy_percent": -17.81,
-                    "cumulative_revenue": 841083000,
-                    "cumulative_growth_percent": -23.17
-                },
-                {
-                    "month": "2026-04",
-                    "revenue": 285106000,
-                    "mom_percent": -3.92,
-                    "yoy_percent": -27.74,
-                    "cumulative_revenue": 1126189000,
-                    "cumulative_growth_percent": -24.38
-                },
-                {
-                    "month": "2026-05",
-                    "revenue": 289500000,
-                    "mom_percent": 1.54,
-                    "yoy_percent": -32.8,
-                    "cumulative_revenue": 1415689000,
-                    "cumulative_growth_percent": -26.27
-                },
-                {
-                    "month": "2026-06",
-                    "revenue": 356053000,
-                    "mom_percent": 22.99,
-                    "yoy_percent": -28.53,
-                    "cumulative_revenue": 1771742000,
-                    "cumulative_growth_percent": -26.74
-                },
-                {
-                    "month": "2026-07",
-                    "revenue": 381127000,
-                    "mom_percent": 7.04,
-                    "yoy_percent": -25.02,
-                    "cumulative_revenue": 2152869000,
-                    "cumulative_growth_percent": -26.44
-                },
-                {
-                    "month": "2026-08",
-                    "revenue": 781310000,
-                    "mom_percent": 105.0,
-                    "yoy_percent": 92.18,
-                    "cumulative_revenue": 2934179000,
-                    "cumulative_growth_percent": -11.97
-                },
-                {
-                    "month": "2026-09",
-                    "revenue": 844050000,
-                    "mom_percent": 8.03,
-                    "yoy_percent": 84.05,
-                    "cumulative_revenue": 3778229000,
-                    "cumulative_growth_percent": -0.36
-                },
-                {
-                    "month": "2026-10",
-                    "revenue": 1091222000,
-                    "mom_percent": 29.28,
-                    "yoy_percent": 123.16,
-                    "cumulative_revenue": 4869451000,
-                    "cumulative_growth_percent": 13.75
-                }
-            ],
-            "quarterly_revenue": [
-                {
-                    "quarter": "2025-12-31",
-                    "revenue": 1552713000,
-                    "qoq_percent": 13.05,
-                    "inventories": 0,
-                    "inventories_qoq_percent": 0.0,
-                    "current_liabilities": 3325905000,
-                    "current_liabilities_qoq_percent": 14.98
-                },
-                {
-                    "quarter": "2026-03-31",
-                    "revenue": 841083000,
-                    "qoq_percent": -45.83,
-                    "inventories": 0,
-                    "inventories_qoq_percent": 0.0,
-                    "current_liabilities": 3561067000,
-                    "current_liabilities_qoq_percent": 7.07
-                },
-                {
-                    "quarter": "2026-06-30",
-                    "revenue": 930659000,
-                    "qoq_percent": 10.65,
-                    "inventories": 0,
-                    "inventories_qoq_percent": 0.0,
-                    "current_liabilities": 3682550000,
-                    "current_liabilities_qoq_percent": 3.41
-                },
-                {
-                    "quarter": "2026-09-30",
-                    "revenue": 2006488000,
-                    "qoq_percent": 115.6,
-                    "inventories": 0,
-                    "inventories_qoq_percent": 0.0,
-                    "current_liabilities": 3612037000,
-                    "current_liabilities_qoq_percent": -1.91
-                }
-            ]
         },
         {
             "stock_id": "2731",
@@ -10510,14 +10510,14 @@
         {
             "stock_id": "2891",
             "name": "中信金",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 2000.1,
-            "cumulative_yoy_percent": 0.93,
-            "latest_month_mom_percent": -17.34,
-            "latest_month_yoy_percent": -27.16,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 0.93%)",
-            "revenue_stars": 4,
+            "cumulative_revenue_billion": 2163.91,
+            "cumulative_yoy_percent": -2.55,
+            "latest_month_mom_percent": -7.1,
+            "latest_month_yoy_percent": -31.41,
+            "revenue_rating": "⭐⭐⭐ 溫和整理 (累計YoY -2.55%)",
+            "revenue_stars": 3,
             "latest_quarter_revenue_billion": 637.8,
             "latest_quarter_revenue_qoq_percent": 8.58,
             "latest_inventories_billion": 0.0,
@@ -10531,25 +10531,17 @@
             "liabilities_stars": 0,
             "capital_billion": 1967.7,
             "avg_operating_margin_percent": 35.0,
-            "est_cumulative_eps_op_basis": 3.56,
-            "est_cumulative_eps_after_tax": 2.78,
-            "projected_full_year_eps": 3.34,
+            "est_cumulative_eps_op_basis": 3.85,
+            "est_cumulative_eps_after_tax": 3.0,
+            "projected_full_year_eps": 3.27,
             "prev_year_2025_eps": 4.08,
             "latest_dividend": 2.5,
             "payout_ratio": 0.61,
-            "est_next_dividend": 2.04,
-            "score": 2,
+            "est_next_dividend": 1.99,
+            "score": 1,
             "outlook": "⏳ 觀望等待 (交屋空窗/靜待新案入帳)",
             "outlook_tag": "WAIT",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 23881840000,
-                    "mom_percent": -1.35,
-                    "yoy_percent": 45.81,
-                    "cumulative_revenue": 222049137000,
-                    "cumulative_growth_percent": 27.94
-                },
                 {
                     "month": "2025-12",
                     "revenue": 22845536000,
@@ -10637,6 +10629,14 @@
                     "yoy_percent": -27.16,
                     "cumulative_revenue": 200009853000,
                     "cumulative_growth_percent": 0.93
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 16380867000,
+                    "mom_percent": -7.1,
+                    "yoy_percent": -31.41,
+                    "cumulative_revenue": 216390720000,
+                    "cumulative_growth_percent": -2.55
                 }
             ],
             "quarterly_revenue": [
@@ -12051,13 +12051,13 @@
         "5511": {
             "stock_id": "5511",
             "name": "德昌",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 93.05,
-            "cumulative_yoy_percent": 9.75,
-            "latest_month_mom_percent": -14.32,
-            "latest_month_yoy_percent": 3.53,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 9.75%)",
+            "cumulative_revenue_billion": 103.62,
+            "cumulative_yoy_percent": 10.93,
+            "latest_month_mom_percent": 19.88,
+            "latest_month_yoy_percent": 22.51,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.93%)",
             "revenue_stars": 4,
             "latest_quarter_revenue_billion": 30.76,
             "latest_quarter_revenue_qoq_percent": 4.5,
@@ -12072,25 +12072,17 @@
             "liabilities_stars": 3,
             "capital_billion": 13.6,
             "avg_operating_margin_percent": 12.43,
-            "est_cumulative_eps_op_basis": 8.5,
-            "est_cumulative_eps_after_tax": 6.63,
-            "projected_full_year_eps": 7.96,
+            "est_cumulative_eps_op_basis": 9.47,
+            "est_cumulative_eps_after_tax": 7.39,
+            "projected_full_year_eps": 8.06,
             "prev_year_2025_eps": 10.63,
             "latest_dividend": 5.59,
             "payout_ratio": 0.53,
-            "est_next_dividend": 4.22,
+            "est_next_dividend": 4.27,
             "score": 4,
             "outlook": "⚖️ 中性穩健 (穩定交屋/殖利率護體)",
             "outlook_tag": "NEUTRAL",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 862360000,
-                    "mom_percent": 1.31,
-                    "yoy_percent": 30.63,
-                    "cumulative_revenue": 9341214000,
-                    "cumulative_growth_percent": 16.09
-                },
                 {
                     "month": "2025-12",
                     "revenue": 1742497000,
@@ -12178,6 +12170,14 @@
                     "yoy_percent": 3.53,
                     "cumulative_revenue": 9305407000,
                     "cumulative_growth_percent": 9.75
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 1056487000,
+                    "mom_percent": 19.88,
+                    "yoy_percent": 22.51,
+                    "cumulative_revenue": 10361894000,
+                    "cumulative_growth_percent": 10.93
                 }
             ],
             "quarterly_revenue": [
@@ -12564,13 +12564,13 @@
         "2539": {
             "stock_id": "2539",
             "name": "櫻花建",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 119.7,
-            "cumulative_yoy_percent": 10.83,
-            "latest_month_mom_percent": 1314.14,
-            "latest_month_yoy_percent": 157.62,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.83%)",
+            "cumulative_revenue_billion": 129.64,
+            "cumulative_yoy_percent": 18.26,
+            "latest_month_mom_percent": -56.54,
+            "latest_month_yoy_percent": 513.31,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 18.26%)",
             "revenue_stars": 4,
             "latest_quarter_revenue_billion": 11.32,
             "latest_quarter_revenue_qoq_percent": -81.36,
@@ -12585,25 +12585,17 @@
             "liabilities_stars": 3,
             "capital_billion": 145.56,
             "avg_operating_margin_percent": 38.3,
-            "est_cumulative_eps_op_basis": 3.15,
-            "est_cumulative_eps_after_tax": 2.46,
-            "projected_full_year_eps": 2.95,
+            "est_cumulative_eps_op_basis": 3.41,
+            "est_cumulative_eps_after_tax": 2.66,
+            "projected_full_year_eps": 2.9,
             "prev_year_2025_eps": 3.78,
             "latest_dividend": 2.8,
             "payout_ratio": 0.74,
-            "est_next_dividend": 2.18,
+            "est_next_dividend": 2.15,
             "score": 4,
             "outlook": "⚖️ 中性穩健 (穩定交屋/殖利率護體)",
             "outlook_tag": "NEUTRAL",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 162105000,
-                    "mom_percent": -81.75,
-                    "yoy_percent": -58.99,
-                    "cumulative_revenue": 10962688000,
-                    "cumulative_growth_percent": 38.18
-                },
                 {
                     "month": "2025-12",
                     "revenue": 3040562000,
@@ -12691,6 +12683,14 @@
                     "yoy_percent": 157.62,
                     "cumulative_revenue": 11970034000,
                     "cumulative_growth_percent": 10.83
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 994206000,
+                    "mom_percent": -56.54,
+                    "yoy_percent": 513.31,
+                    "cumulative_revenue": 12964240000,
+                    "cumulative_growth_percent": 18.26
                 }
             ],
             "quarterly_revenue": [
@@ -12906,13 +12906,13 @@
         "6177": {
             "stock_id": "6177",
             "name": "達麗",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 118.32,
-            "cumulative_yoy_percent": 300.24,
-            "latest_month_mom_percent": -53.9,
-            "latest_month_yoy_percent": 98.47,
-            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +300.24%)",
+            "cumulative_revenue_billion": 121.44,
+            "cumulative_yoy_percent": 264.47,
+            "latest_month_mom_percent": -24.61,
+            "latest_month_yoy_percent": -16.99,
+            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +264.47%)",
             "revenue_stars": 5,
             "latest_quarter_revenue_billion": 31.08,
             "latest_quarter_revenue_qoq_percent": -10.32,
@@ -12927,25 +12927,17 @@
             "liabilities_stars": 3,
             "capital_billion": 47.24,
             "avg_operating_margin_percent": 26.44,
-            "est_cumulative_eps_op_basis": 6.62,
-            "est_cumulative_eps_after_tax": 5.16,
-            "projected_full_year_eps": 6.19,
+            "est_cumulative_eps_op_basis": 6.8,
+            "est_cumulative_eps_after_tax": 5.3,
+            "projected_full_year_eps": 5.78,
             "prev_year_2025_eps": 3.83,
             "latest_dividend": 3.0,
             "payout_ratio": 0.78,
-            "est_next_dividend": 4.83,
+            "est_next_dividend": 4.51,
             "score": 7,
             "outlook": "🔥 強烈偏多 (交屋高峰+新案擴張+獲利創高)",
             "outlook_tag": "STRONG_BUY",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 375689000,
-                    "mom_percent": 80.24,
-                    "yoy_percent": -82.78,
-                    "cumulative_revenue": 3331934000,
-                    "cumulative_growth_percent": -72.02
-                },
                 {
                     "month": "2025-12",
                     "revenue": 6199134000,
@@ -13033,6 +13025,14 @@
                     "yoy_percent": 98.47,
                     "cumulative_revenue": 11832024000,
                     "cumulative_growth_percent": 300.24
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 311867000,
+                    "mom_percent": -24.61,
+                    "yoy_percent": -16.99,
+                    "cumulative_revenue": 12143891000,
+                    "cumulative_growth_percent": 264.47
                 }
             ],
             "quarterly_revenue": [
@@ -13590,13 +13590,13 @@
         "2412": {
             "stock_id": "2412",
             "name": "中華電",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 2126.93,
-            "cumulative_yoy_percent": 11.13,
-            "latest_month_mom_percent": -2.67,
-            "latest_month_yoy_percent": 13.45,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 11.13%)",
+            "cumulative_revenue_billion": 2360.37,
+            "cumulative_yoy_percent": 10.89,
+            "latest_month_mom_percent": -1.7,
+            "latest_month_yoy_percent": 8.81,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.89%)",
             "revenue_stars": 4,
             "latest_quarter_revenue_billion": 675.93,
             "latest_quarter_revenue_qoq_percent": 10.15,
@@ -13611,25 +13611,17 @@
             "liabilities_stars": 3,
             "capital_billion": 775.74,
             "avg_operating_margin_percent": 20.73,
-            "est_cumulative_eps_op_basis": 5.68,
-            "est_cumulative_eps_after_tax": 4.43,
-            "projected_full_year_eps": 5.32,
+            "est_cumulative_eps_op_basis": 6.31,
+            "est_cumulative_eps_after_tax": 4.92,
+            "projected_full_year_eps": 5.37,
             "prev_year_2025_eps": 4.99,
             "latest_dividend": 5.2,
             "payout_ratio": 1.0,
-            "est_next_dividend": 5.32,
+            "est_next_dividend": 5.37,
             "score": 6,
             "outlook": "📈 偏多向上 (基本面轉強/獲利成長)",
             "outlook_tag": "BULLISH",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 21453973000,
-                    "mom_percent": 2.49,
-                    "yoy_percent": 6.07,
-                    "cumulative_revenue": 212849854000,
-                    "cumulative_growth_percent": 3.82
-                },
                 {
                     "month": "2025-12",
                     "revenue": 23264555000,
@@ -13717,6 +13709,14 @@
                     "yoy_percent": 13.45,
                     "cumulative_revenue": 212692806000,
                     "cumulative_growth_percent": 11.13
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 23344071000,
+                    "mom_percent": -1.7,
+                    "yoy_percent": 8.81,
+                    "cumulative_revenue": 236036877000,
+                    "cumulative_growth_percent": 10.89
                 }
             ],
             "quarterly_revenue": [
@@ -15813,13 +15813,13 @@
         "1316": {
             "stock_id": "1316",
             "name": "上曜",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 67.47,
-            "cumulative_yoy_percent": 107.76,
-            "latest_month_mom_percent": -11.45,
-            "latest_month_yoy_percent": 57.77,
-            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +107.76%)",
+            "cumulative_revenue_billion": 74.69,
+            "cumulative_yoy_percent": 93.85,
+            "latest_month_mom_percent": 11.01,
+            "latest_month_yoy_percent": 19.22,
+            "revenue_rating": "⭐⭐⭐⭐⭐ 強勢成長 (累計YoY +93.85%)",
             "revenue_stars": 5,
             "latest_quarter_revenue_billion": 21.47,
             "latest_quarter_revenue_qoq_percent": 2.8,
@@ -15834,8 +15834,8 @@
             "liabilities_stars": 3,
             "capital_billion": 40.16,
             "avg_operating_margin_percent": 12.5,
-            "est_cumulative_eps_op_basis": 2.1,
-            "est_cumulative_eps_after_tax": 1.64,
+            "est_cumulative_eps_op_basis": 2.32,
+            "est_cumulative_eps_after_tax": 1.81,
             "projected_full_year_eps": 1.97,
             "prev_year_2025_eps": -0.52,
             "latest_dividend": 0.0,
@@ -15845,14 +15845,6 @@
             "outlook": "🔥 強烈偏多 (交屋高峰+新案擴張+獲利創高)",
             "outlook_tag": "STRONG_BUY",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 605369000,
-                    "mom_percent": 46.91,
-                    "yoy_percent": 266.03,
-                    "cumulative_revenue": 3852714000,
-                    "cumulative_growth_percent": 197.13
-                },
                 {
                     "month": "2025-12",
                     "revenue": 630347000,
@@ -15940,6 +15932,14 @@
                     "yoy_percent": 57.77,
                     "cumulative_revenue": 6746777000,
                     "cumulative_growth_percent": 107.76
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 721733000,
+                    "mom_percent": 11.01,
+                    "yoy_percent": 19.22,
+                    "cumulative_revenue": 7468510000,
+                    "cumulative_growth_percent": 93.85
                 }
             ],
             "quarterly_revenue": [
@@ -16326,13 +16326,13 @@
         "5209": {
             "stock_id": "5209",
             "name": "新鼎",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 48.69,
-            "cumulative_yoy_percent": 13.75,
-            "latest_month_mom_percent": 29.28,
-            "latest_month_yoy_percent": 123.16,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 13.75%)",
+            "cumulative_revenue_billion": 59.35,
+            "cumulative_yoy_percent": 24.5,
+            "latest_month_mom_percent": -2.35,
+            "latest_month_yoy_percent": 119.04,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 24.5%)",
             "revenue_stars": 4,
             "latest_quarter_revenue_billion": 20.06,
             "latest_quarter_revenue_qoq_percent": 115.6,
@@ -16347,25 +16347,17 @@
             "liabilities_stars": 3,
             "capital_billion": 3.05,
             "avg_operating_margin_percent": 9.3,
-            "est_cumulative_eps_op_basis": 14.85,
-            "est_cumulative_eps_after_tax": 11.58,
-            "projected_full_year_eps": 13.9,
+            "est_cumulative_eps_op_basis": 18.1,
+            "est_cumulative_eps_after_tax": 14.12,
+            "projected_full_year_eps": 15.4,
             "prev_year_2025_eps": 16.17,
             "latest_dividend": 12.95,
             "payout_ratio": 0.8,
-            "est_next_dividend": 11.12,
+            "est_next_dividend": 12.32,
             "score": 2,
             "outlook": "⏳ 觀望等待 (交屋空窗/靜待新案入帳)",
             "outlook_tag": "WAIT",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 486487000,
-                    "mom_percent": -0.51,
-                    "yoy_percent": 19.71,
-                    "cumulative_revenue": 4767181000,
-                    "cumulative_growth_percent": -19.46
-                },
                 {
                     "month": "2025-12",
                     "revenue": 577241000,
@@ -16453,6 +16445,14 @@
                     "yoy_percent": 123.16,
                     "cumulative_revenue": 4869451000,
                     "cumulative_growth_percent": 13.75
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 1065598000,
+                    "mom_percent": -2.35,
+                    "yoy_percent": 119.04,
+                    "cumulative_revenue": 5935049000,
+                    "cumulative_growth_percent": 24.5
                 }
             ],
             "quarterly_revenue": [
@@ -16668,13 +16668,13 @@
         "6219": {
             "stock_id": "6219",
             "name": "富旺",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 28.34,
-            "cumulative_yoy_percent": 36191.38,
-            "latest_month_mom_percent": 9.47,
-            "latest_month_yoy_percent": 109179.46,
-            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +36191.38%)",
+            "cumulative_revenue_billion": 29.47,
+            "cumulative_yoy_percent": 6460.42,
+            "latest_month_mom_percent": -59.75,
+            "latest_month_yoy_percent": 205.7,
+            "revenue_rating": "⭐⭐⭐⭐⭐ 交屋大爆發 (累計YoY +6460.42%)",
             "revenue_stars": 5,
             "latest_quarter_revenue_billion": 12.77,
             "latest_quarter_revenue_qoq_percent": 914.19,
@@ -16689,25 +16689,17 @@
             "liabilities_stars": 3,
             "capital_billion": 12.5,
             "avg_operating_margin_percent": 12.0,
-            "est_cumulative_eps_op_basis": 2.72,
-            "est_cumulative_eps_after_tax": 2.12,
-            "projected_full_year_eps": 2.54,
+            "est_cumulative_eps_op_basis": 2.83,
+            "est_cumulative_eps_after_tax": 2.21,
+            "projected_full_year_eps": 2.41,
             "prev_year_2025_eps": -0.8,
             "latest_dividend": 0.5,
             "payout_ratio": 0.6,
-            "est_next_dividend": 1.52,
+            "est_next_dividend": 1.45,
             "score": 7,
             "outlook": "🔥 強烈偏多 (交屋高峰+新案擴張+獲利創高)",
             "outlook_tag": "STRONG_BUY",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 37119000,
-                    "mom_percent": 14287.21,
-                    "yoy_percent": -84.72,
-                    "cumulative_revenue": 44928000,
-                    "cumulative_growth_percent": -97.85
-                },
                 {
                     "month": "2025-12",
                     "revenue": 2724601000,
@@ -16795,6 +16787,14 @@
                     "yoy_percent": 109179.46,
                     "cumulative_revenue": 2833994000,
                     "cumulative_growth_percent": 36191.38
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 113472000,
+                    "mom_percent": -59.75,
+                    "yoy_percent": 205.7,
+                    "cumulative_revenue": 2947466000,
+                    "cumulative_growth_percent": 6460.42
                 }
             ],
             "quarterly_revenue": [
@@ -19062,13 +19062,13 @@
         "4904": {
             "stock_id": "4904",
             "name": "遠傳",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 978.48,
-            "cumulative_yoy_percent": 10.32,
-            "latest_month_mom_percent": 5.98,
-            "latest_month_yoy_percent": 5.32,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.32%)",
+            "cumulative_revenue_billion": 1090.59,
+            "cumulative_yoy_percent": 10.16,
+            "latest_month_mom_percent": -3.5,
+            "latest_month_yoy_percent": 8.72,
+            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 10.16%)",
             "revenue_stars": 4,
             "latest_quarter_revenue_billion": 297.61,
             "latest_quarter_revenue_qoq_percent": 3.83,
@@ -19083,25 +19083,17 @@
             "liabilities_stars": 3,
             "capital_billion": 360.77,
             "avg_operating_margin_percent": 15.76,
-            "est_cumulative_eps_op_basis": 4.27,
-            "est_cumulative_eps_after_tax": 3.33,
-            "projected_full_year_eps": 4.0,
+            "est_cumulative_eps_op_basis": 4.76,
+            "est_cumulative_eps_after_tax": 3.71,
+            "projected_full_year_eps": 4.05,
             "prev_year_2025_eps": 3.82,
             "latest_dividend": 3.45,
             "payout_ratio": 0.9,
-            "est_next_dividend": 3.6,
+            "est_next_dividend": 3.65,
             "score": 6,
             "outlook": "📈 偏多向上 (基本面轉強/獲利成長)",
             "outlook_tag": "BULLISH",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 10312164000,
-                    "mom_percent": -6.52,
-                    "yoy_percent": 10.5,
-                    "cumulative_revenue": 99005425000,
-                    "cumulative_growth_percent": 4.62
-                },
                 {
                     "month": "2025-12",
                     "revenue": 11340652000,
@@ -19189,6 +19181,14 @@
                     "yoy_percent": 5.32,
                     "cumulative_revenue": 97847853000,
                     "cumulative_growth_percent": 10.32
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 11211597000,
+                    "mom_percent": -3.5,
+                    "yoy_percent": 8.72,
+                    "cumulative_revenue": 109059450000,
+                    "cumulative_growth_percent": 10.16
                 }
             ],
             "quarterly_revenue": [
@@ -20222,14 +20222,14 @@
         "2891": {
             "stock_id": "2891",
             "name": "中信金",
-            "latest_month": "2026-10",
+            "latest_month": "2026-11",
             "latest_quarter": "2026-09-30",
-            "cumulative_revenue_billion": 2000.1,
-            "cumulative_yoy_percent": 0.93,
-            "latest_month_mom_percent": -17.34,
-            "latest_month_yoy_percent": -27.16,
-            "revenue_rating": "⭐⭐⭐⭐ 穩健/轉強 (累計YoY 0.93%)",
-            "revenue_stars": 4,
+            "cumulative_revenue_billion": 2163.91,
+            "cumulative_yoy_percent": -2.55,
+            "latest_month_mom_percent": -7.1,
+            "latest_month_yoy_percent": -31.41,
+            "revenue_rating": "⭐⭐⭐ 溫和整理 (累計YoY -2.55%)",
+            "revenue_stars": 3,
             "latest_quarter_revenue_billion": 637.8,
             "latest_quarter_revenue_qoq_percent": 8.58,
             "latest_inventories_billion": 0.0,
@@ -20243,25 +20243,17 @@
             "liabilities_stars": 0,
             "capital_billion": 1967.7,
             "avg_operating_margin_percent": 35.0,
-            "est_cumulative_eps_op_basis": 3.56,
-            "est_cumulative_eps_after_tax": 2.78,
-            "projected_full_year_eps": 3.34,
+            "est_cumulative_eps_op_basis": 3.85,
+            "est_cumulative_eps_after_tax": 3.0,
+            "projected_full_year_eps": 3.27,
             "prev_year_2025_eps": 4.08,
             "latest_dividend": 2.5,
             "payout_ratio": 0.61,
-            "est_next_dividend": 2.04,
-            "score": 2,
+            "est_next_dividend": 1.99,
+            "score": 1,
             "outlook": "⏳ 觀望等待 (交屋空窗/靜待新案入帳)",
             "outlook_tag": "WAIT",
             "monthly_revenue": [
-                {
-                    "month": "2025-11",
-                    "revenue": 23881840000,
-                    "mom_percent": -1.35,
-                    "yoy_percent": 45.81,
-                    "cumulative_revenue": 222049137000,
-                    "cumulative_growth_percent": 27.94
-                },
                 {
                     "month": "2025-12",
                     "revenue": 22845536000,
@@ -20349,6 +20341,14 @@
                     "yoy_percent": -27.16,
                     "cumulative_revenue": 200009853000,
                     "cumulative_growth_percent": 0.93
+                },
+                {
+                    "month": "2026-11",
+                    "revenue": 16380867000,
+                    "mom_percent": -7.1,
+                    "yoy_percent": -31.41,
+                    "cumulative_revenue": 216390720000,
+                    "cumulative_growth_percent": -2.55
                 }
             ],
             "quarterly_revenue": [
