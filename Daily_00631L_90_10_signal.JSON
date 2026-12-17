@@ -2,15 +2,15 @@
   "strategy_version": "v2_agile_2x_fast",
   "strategy_name": "00631L × 微台/小台 90:10「2x 靈敏快進快出鎖利 ＋ 確定再向下 2倍敏銳放空 (10x➔15x)」雙帳戶策略",
   "file_name": "Daily_00631L_90_10_signal.JSON",
-  "generated_at": "2026-12-16 18:05:10",
+  "generated_at": "2026-12-17 18:02:13",
   "scheduled_run_time": "每日 18:00 自動更新",
   "backtest_summary": {
     "strategy": "2x 靈敏快進快出鎖利 ＋ 確定再向下 2倍敏銳放空 (10x➔15x)",
-    "total_ret_pct": 2849.15,
-    "cagr_pct": 42.33,
+    "total_ret_pct": 3054.41,
+    "cagr_pct": 43.31,
     "mdd_pct": -44.03,
-    "calmar": 0.96,
-    "sharpe": 1.21,
+    "calmar": 0.98,
+    "sharpe": 1.23,
     "annual_win_rate_pct": 80.0,
     "bottom_reinvest_times": 19,
     "cum_bottom_share_boost_pct": 191.2,
@@ -22,25 +22,25 @@
   "current": {
     "ticker": "00631L.TW",
     "name": "元大台灣50正2",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "time": "13:30:00 (台股收盤)",
-    "open": 20.66,
-    "high": 22.04,
-    "low": 19.89,
-    "close_price": 22.0,
-    "change": 0.85,
-    "change_pct": 4.02,
+    "open": 22.98,
+    "high": 23.77,
+    "low": 22.92,
+    "close_price": 23.74,
+    "change": 1.74,
+    "change_pct": 7.91,
     "regime_code": "BULL_STANDBY_90_10",
     "regime_badge": "🔥 STEP 1 現貨 90% 續抱 + 10% 保證金待命 (0 口)",
     "pill_class": "action-hold-long",
     "is_short_active": false,
     "eff_hedge_ratio_pct": 0.0,
-    "today_instruction": "🎯 今日重點：00631L 收 22.00 元（5日線 22.31 元），維持 90% 現貨續抱、10% 期貨保證金待命（空單 0 口）。",
-    "etf_weight_pct": 88.0,
-    "fut_weight_pct": 12.0,
-    "sim_1m_etf_ntd": 879999,
-    "sim_1m_fut_ntd": 120001,
-    "sim_1m_etf_shares": 40000,
+    "today_instruction": "🎯 今日重點：00631L 收 23.74 元（5日線 22.14 元），維持 90% 現貨續抱、10% 期貨保證金待命（空單 0 口）。",
+    "etf_weight_pct": 88.78,
+    "fut_weight_pct": 11.22,
+    "sim_1m_etf_ntd": 887807,
+    "sim_1m_fut_ntd": 112193,
+    "sim_1m_etf_shares": 37397,
     "cum_bottom_share_boost_pct": 191.2,
     "final_net_shares_mult": 1.59,
     "bottom_reinvest_times": 19,
@@ -50,11 +50,11 @@
   "current_slots": [
     {
       "slot_key": "STEP 1｜90% 現貨倉",
-      "weight_badge": "佔比 88.0%",
+      "weight_badge": "佔比 88.8%",
       "card_title": "00631L 核心長抱倉",
       "card_style": "filled-first",
-      "main_value": "40,000 股",
-      "main_unit": "(現價 22.00 元)",
+      "main_value": "37,397 股",
+      "main_unit": "(現價 23.74 元)",
       "sub_datetime": "",
       "reason_text": "牛市長抱 90% 享正2複利；急跌段靠期貨獲利低檔增持股數。",
       "metrics": [
@@ -78,7 +78,7 @@
       "main_value": "10x 鎖利",
       "main_unit": "(微台 2~3 口)",
       "sub_datetime": "",
-      "reason_text": "條件：高檔跌破月線 (24.77) ＆ 10日線 (24.15) 且 MACD 轉綠。",
+      "reason_text": "條件：高檔跌破月線 (24.73) ＆ 10日線 (23.62) 且 MACD 轉綠。",
       "metrics": [
         {
           "label": "假反轉保護",
@@ -100,7 +100,7 @@
       "main_value": "15x 重拳",
       "main_unit": "(微台 3~4 口)",
       "sub_datetime": "",
-      "reason_text": "條件：破 5日線 (22.31) 且雙均線斜率急殺 (-2.40% / -0.97%)。",
+      "reason_text": "條件：破 5日線 (22.14) 且雙均線斜率急殺 (-2.19% / -0.17%)。",
       "metrics": [
         {
           "label": "目前未實現獲利",
@@ -119,14 +119,14 @@
       "weight_badge": "累計 19 次抄底",
       "card_title": "反轉即平倉 ➔ 90:10 買現貨",
       "card_style": "filled-first",
-      "main_value": "防線 22.31 元",
+      "main_value": "防線 22.14 元",
       "main_unit": "(5日線 MA5)",
       "sub_datetime": "",
-      "reason_text": "出場：站回 5日線 (22.31)、移動停利鎖 76% 獲利、或 RSI(6)≤12 紅K。",
+      "reason_text": "出場：站回 5日線 (22.14)、移動停利鎖 76% 獲利、或 RSI(6)≤12 紅K。",
       "metrics": [
         {
           "label": "目前 RSI(6) / 最低",
-          "value": "35.6 / 近15日最低 25.4",
+          "value": "50.1 / 近15日最低 25.4",
           "color": "neutral"
         },
         {
@@ -305,34 +305,34 @@
       "card_title": "⚡ 1. 現貨開始反轉・第一段鎖利雷達 (10x)",
       "is_triggered": false,
       "badge_text": "🟢 未觸發高檔反轉",
-      "ma5": 22.31,
-      "ma10": 24.15,
-      "ma20": 24.77,
-      "ma60": 31.92,
+      "ma5": 22.14,
+      "ma10": 23.62,
+      "ma20": 24.73,
+      "ma60": 31.69,
       "max_bias60_15d": -14.29,
-      "status_summary": "收盤 22.00 vs 5日線 22.31 / 10日線 24.15 / 月線 24.77"
+      "status_summary": "收盤 23.74 vs 5日線 22.14 / 10日線 23.62 / 月線 24.73"
     },
     "slope_steep_card": {
       "card_title": "📐 2. 確定再向下・2倍敏銳加空雷達 (15x)",
-      "is_triggered": true,
-      "badge_text": "🔥 確定再向下 (15x)",
-      "ma10_slope_pct": -2.4,
-      "ma20_slope_pct": -0.97,
-      "ma60_slope_pct": -0.75,
-      "osc_fast": -0.3,
-      "osc_fast_chg": 0.09,
-      "status_summary": "10日斜率 -2.40%/日 | 20日斜率 -0.97%/日 | 快速OSC -0.30"
+      "is_triggered": false,
+      "badge_text": "🟢 穩守5日線未再向下",
+      "ma10_slope_pct": -2.19,
+      "ma20_slope_pct": -0.17,
+      "ma60_slope_pct": -0.73,
+      "osc_fast": -0.04,
+      "osc_fast_chg": 0.25,
+      "status_summary": "10日斜率 -2.19%/日 | 20日斜率 -0.17%/日 | 快速OSC -0.04"
     },
     "panic_rebound_card": {
       "card_title": "💎 3. 快進快出・反轉即平倉雷達 (MA5 & RSI6)",
-      "is_triggered": false,
-      "badge_text": "⚡ 5日線下 (空單續抱)",
-      "ma5": 22.31,
-      "bias5_pct": -1.39,
-      "current_rsi6": 35.6,
+      "is_triggered": true,
+      "badge_text": "✔️ 已站回5日線 (空單平倉)",
+      "ma5": 22.14,
+      "bias5_pct": 7.21,
+      "current_rsi6": 50.1,
       "min_rsi6_15d": 25.4,
       "min_bias20_15d_pct": -15.58,
-      "status_summary": "收盤 22.00 > 5日線 22.31 (+-1.39%) | 近15日最低 RSI(6)=25.4"
+      "status_summary": "收盤 23.74 > 5日線 22.14 (+7.21%) | 近15日最低 RSI(6)=25.4"
     },
     "position_calculator_card": {
       "card_title": "⚖️ 4. 每 100 萬資金快進快出風控表",
@@ -342,7 +342,7 @@
       "target_margin_ntd": 100000,
       "recommended_tmf_contracts": "階段①鎖利：微台 2~3 口 ｜ 階段②再向下：微台 3~4 口",
       "recommended_mtx_contracts": "保本/停損：浮盈+16%設保本+5% ｜ 站回5日線立刻小停損",
-      "status_summary": "十年總報酬 +2849.2% (年化 42.33%) | 淨持股翻至 1.59x"
+      "status_summary": "十年總報酬 +3054.4% (年化 43.31%) | 淨持股翻至 1.59x"
     }
   }
 }
