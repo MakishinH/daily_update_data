@@ -5,7 +5,7 @@
     "change": 204.16,
     "changePercent": 0.41,
     "previousClose": 49595.67,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "^GSPC": {
     "name": "S&P 500 指數",
@@ -13,7 +13,7 @@
     "change": 46.32,
     "changePercent": 0.63,
     "previousClose": 7302.84,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "^IXIC": {
     "name": "NASDAQ 指數",
@@ -21,7 +21,7 @@
     "change": 131.54,
     "changePercent": 0.53,
     "previousClose": 24885.75,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "^SOX": {
     "name": "費城半導體 指數",
@@ -29,7 +29,7 @@
     "change": -71.16,
     "changePercent": -0.7,
     "previousClose": 10196.77,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "^N225": {
     "name": "日經 225 指數",
@@ -37,7 +37,7 @@
     "change": 1053.88,
     "changePercent": 1.75,
     "previousClose": 60384.88,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "^KS11": {
     "name": "韓國綜合股價指數",
@@ -45,7 +45,7 @@
     "change": 168.25,
     "changePercent": 3.28,
     "previousClose": 5122.09,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "TSM": {
     "name": "台積電 ADR",
@@ -53,7 +53,7 @@
     "change": 1.84,
     "changePercent": 0.52,
     "previousClose": 356.2,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "NVDA": {
     "name": "輝達",
@@ -61,7 +61,7 @@
     "change": 0.16,
     "changePercent": 0.11,
     "previousClose": 141.28,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "AAPL": {
     "name": "蘋果",
@@ -69,7 +69,7 @@
     "change": 3.91,
     "changePercent": 1.16,
     "previousClose": 338.1,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "TSLA": {
     "name": "特斯拉",
@@ -77,7 +77,7 @@
     "change": -0.96,
     "changePercent": -0.24,
     "previousClose": 392.5,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "SPCX": {
     "name": "太空探索",
@@ -85,7 +85,7 @@
     "change": -2.71,
     "changePercent": -1.75,
     "previousClose": 154.48,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "AVGO": {
     "name": "博通",
@@ -93,7 +93,7 @@
     "change": 9.44,
     "changePercent": 2.42,
     "previousClose": 390.35,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "AMD": {
     "name": "超微",
@@ -101,7 +101,7 @@
     "change": -8.55,
     "changePercent": -1.67,
     "previousClose": 513.49,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "GOOGL": {
     "name": "Google",
@@ -109,7 +109,7 @@
     "change": 6.06,
     "changePercent": 2.13,
     "previousClose": 284.1,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "META": {
     "name": "Meta",
@@ -117,7 +117,7 @@
     "change": 9.18,
     "changePercent": 1.29,
     "previousClose": 713.31,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "AMZN": {
     "name": "亞馬遜",
@@ -125,7 +125,7 @@
     "change": 3.65,
     "changePercent": 1.37,
     "previousClose": 265.97,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "BRK-B": {
     "name": "波克夏",
@@ -133,7 +133,7 @@
     "change": 0.79,
     "changePercent": 0.14,
     "previousClose": 576.95,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "^TWII": {
     "name": "台股加權指數",
@@ -141,7 +141,7 @@
     "change": 1206.09,
     "changePercent": 3.15,
     "previousClose": 38314.6,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "0050.TW": {
     "name": "元大台灣50",
@@ -149,7 +149,7 @@
     "change": 3.3,
     "changePercent": 3.67,
     "previousClose": 89.85,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   },
   "00631L.TW": {
     "name": "元大50正2",
@@ -157,6 +157,6 @@
     "change": 1.79,
     "changePercent": 7.55,
     "previousClose": 23.72,
-    "updatedAt": "2026-12-21 21:59:22 UTC"
+    "updatedAt": "2026-12-21 23:00:33 UTC"
   }
 }
