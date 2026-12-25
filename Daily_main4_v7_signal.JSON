@@ -1,14 +1,14 @@
 {
   "strategy_name": "台指期 A++ 日線長線波段策略 V7 終極王者版 (正金字塔遞減加碼 40%->30%->20%->10% 封頂)",
   "file_name": "Daily_main4_v7_signal.JSON",
-  "generated_at": "2026-12-24 18:01:41",
+  "generated_at": "2026-12-25 18:00:39",
   "scheduled_run_time": "每日 18:00 自動更新",
   "current": {
     "card_title": "📍 最新日線行情與當前部位狀態卡 (Current)",
     "date": "2026-12-24",
     "time": "13:45:00 (日盤收盤)",
     "datetime": "2026-12-24 13:45:00",
-    "updated_at": "2026-12-24 18:01:41",
+    "updated_at": "2026-12-25 18:00:39",
     "open": 37935.0,
     "high": 38471.0,
     "low": 37777.0,
