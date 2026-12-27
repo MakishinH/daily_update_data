@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27 23:20:39",
+  "updated_at": "2026-12-27 23:42:21",
   "report_date": "2026-12-27",
   "count": 13,
   "sentinel_alerts": [],
   "signals": [
     {
       "trade_date": "2026-12-24",
-      "strategy_title": "0052 V5",
-      "full_strategy_title": "0052 富邦科技 高Beta四態高勝率雙擎多空翻倍策略 (V5)",
+      "strategy_title": "0052 V6",
+      "full_strategy_title": "0052 富邦科技 高Beta四態高勝率雙擎多空翻倍策略 (V6)",
       "ticker": "0052",
       "name": "富邦科技",
       "sector": "ETF科技龍頭",
@@ -19,8 +19,8 @@
     },
     {
       "trade_date": "2026-12-24",
-      "strategy_title": "00631L V5",
-      "full_strategy_title": "00631L00632L 元大台灣50正反向四態高勝率雙擎多空翻倍策略 (V5)",
+      "strategy_title": "00631L V6",
+      "full_strategy_title": "00631L00632L 元大台灣50正反向四態高勝率雙擎多空翻倍策略 (V6)",
       "ticker": "00631L",
       "name": "元大台灣50正2",
       "sector": "槓桿ETF/2X多頭",
