@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-27 23:42:21",
+  "updated_at": "2026-12-27 23:51:20",
   "report_date": "2026-12-27",
   "count": 13,
-  "sentinel_alerts": [],
+  "sentinel_alerts": [
+    {
+      "ticker": "0052",
+      "strategy_title": "0052 V6",
+      "severity": "WARNING",
+      "alert_type": "NEAR_SHORT_SQUEEZE_STOP",
+      "message": "`0052 V6` 空單續抱中，惟底層標的較近 15 日低點已反彈 +6.12%（距 EMA20 -1.11%），接近軋空回補警戒區（>= +5.0%），留意隔日跳空風險。"
+    },
+    {
+      "ticker": "00631L",
+      "strategy_title": "00631L V6",
+      "severity": "WARNING",
+      "alert_type": "NEAR_SHORT_SQUEEZE_STOP",
+      "message": "`00631L V6` 空單續抱中，惟底層標的較近 15 日低點已反彈 +5.00%（距 EMA20 -1.78%），接近軋空回補警戒區（>= +5.0%），留意隔日跳空風險。"
+    }
+  ],
   "signals": [
     {
       "trade_date": "2026-12-24",
